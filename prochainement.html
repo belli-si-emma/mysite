@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <title>Belli-Si-Emma</title>
+    <link rel="stylesheet" type="text/css" href="../css/style1.css"/>
+    <meta name="viewport" content="width=device-width; maximum-scale=1; minimum-scale=1;" />
+</head>
+
+<body>
+    <section id="wrap">
+        <header>
+            <h1>Belli-si-emma : mes projets à venir</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li> 
+                <li><a href="Introduction.html">Introduction</a></li>
+                <li><a href="Albums.html">Albums</a></li>
+                <li><a href="Prochainement.html">Prochainement</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h2>Un avenir haut en rythme et en couleurs</h2>
+
+            <section class="deuxcol">
+                <figure class="demipage">
+                    <a href="http://www.blindtextgenerator.com/fr" target="_blank">
+                        <img src="../image/blindtext.jpg" alt="Image du blind text generator"/>
+                    </a>
+                </figure>
+
+                <p class="demipage">
+                    Mes projets en cours
+
+La musique est bien plus qu’une passion pour moi, c’est une mission. En ce moment, je travaille sur une multitude de projets qui me tiennent à cœur et qui vont bien au-delà de ma propre carrière. Mon ambition ? Créer des univers sonores riches, partager mes expériences et offrir des opportunités à ceux qui veulent faire vibrer le Québec et le monde.
+
+Je prépare de nouveaux titres qui exploreront différents styles, toujours avec cette énergie et cette authenticité qui me définissent. Mais mon projet ne s’arrête pas là : je veux collaborer avec de futurs artistes émergents, DJs, chanteurs et musiciennes en herbe. Que ce soit en composant pour eux, en produisant des beats, ou en leur offrant mes paroles et mes textes, mon but est de les accompagner pour qu’ils trouvent leur voix et leur style unique.
+
+Chaque morceau que je crée est pensé comme un pont : entre les générations d’artistes, entre les rythmes du Québec et les influences du monde, entre les émotions et les mélodies. Je veux que chaque artiste qui s’associe à moi sente qu’il peut expérimenter, oser, et grandir dans sa créativité.
+
+Ce chemin est aussi un partage avec vous, le public. Parce que la musique n’existe vraiment que lorsqu’elle est entendue, ressentie, vécue. Bientôt, vous découvrirez des sons inédits, des collaborations surprenantes, et des textes qui racontent des histoires fortes et sincères. Restez connectés, car l’aventure ne fait que commencer, et je promets des moments de musique qui feront danser, rêver et réfléchir.
+
+Créer, transmettre et inspirer : voilà ce qui guide chacun de mes pas, et je suis impatiente de vous embarquer avec moi dans cette prochaine étape.
+                </p>
+            </section>
+
+            <h3>Créer, c’est plus qu’un métier, c’est une mission</h3>
+
+            <p class="citation">
+                "Without music, life would be a mistake."<br/>
+                – Friedrich Nietzsche –
+            </p>
+
+            <!-- Lecteur audio avec GIF -->
+            <section style="text-align:center; margin-top:30px;">
+                <h3>Écoutez mes titres</h3>
+
+                <!-- GIF qui change à chaque piste -->
+                <figure>
+                    <img id="trackGif" src="../image/mama.gif" alt="GIF de la musique" style="width:300px; height:auto; margin-bottom:10px;">
+                </figure>
+
+                <audio id="player" controls>
+                    <source src="../audio/mama.wav" type="audio/wav">
+                    Votre navigateur ne supporte pas la lecture audio.
+                </audio>
+
+                <div style="margin-top:10px;">
+                    <button id="prevBtn" style="padding:8px 16px; font-weight:bold;">Précédent</button>
+                    <button id="nextBtn" style="padding:8px 16px; font-weight:bold;">Suivant</button>
+                </div>
+
+                <p id="currentTrack" style="margin-top:5px; font-weight:bold;">Artiste : Belli-si-emma | Titre : Mama</p>
+            </section>
+        </main>    
+
+        <section id="social-media">
+            <h3>Suivez-moi sur les réseaux sociaux</h3>
+            <ul class="social-list">
+                <li><a href="https://www.tiktok.com/@bellisiemma" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+                <li><a href="https://www.iheart.com/artist/belli-si-emma-46533606/" target="_blank" rel="noopener noreferrer">iHeartRadio</a></li>
+                <li><a href="https://www.amazon.com/music/player/artists/B0F76MRVBF/belli-si-emma" target="_blank" rel="noopener noreferrer">Amazon Music</a></li>
+                <li><a href="https://www.boomplay.com/artists/111418426" target="_blank" rel="noopener noreferrer">Boomplay</a></li>
+                <li><a href="https://www.youtube.com/@Belli-Si-Emma" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://open.spotify.com/intl-fr/artist/1CN7XcaMcGs7IUkHrOBacC?si=YnxrQcAVTpCavARgxWy48w" target="_blank" rel="noopener noreferrer">Spotify</a></li>
+            </ul>
+        </section>
+
+        <footer>
+            <p><a href="mailto:herouxmc@csdm.qc.ca">Courriel webmestre</a></p>
+        </footer>
+    </section>
+
+    <script>
+        const tracks = [
+            {title:"Mama", file:"../audio/mama.wav", gif:"../image/mama.gif"},
+            {title:"Ritmo Global", file:"../audio/global.wav", gif:"../image/global.gif"},
+            {title:"Real Bish Bday", file:"../audio/bish.wav", gif:"../image/bish.gif"},
+            {title:"Will you Smile", file:"../audio/smile.wav", gif:"../image/smile.gif"}
+        ];
+
+        let current = 0;
+        const player = document.getElementById("player");
+        const currentTrack = document.getElementById("currentTrack");
+        const trackGif = document.getElementById("trackGif");
+        const nextBtn = document.getElementById("nextBtn");
+        const prevBtn = document.getElementById("prevBtn");
+
+        function playTrack(index) {
+            player.src = tracks[index].file;
+            player.play();
+            currentTrack.textContent = `Artiste : Belli-si-emma | Titre : ${tracks[index].title}`;
+            trackGif.src = tracks[index].gif;
+        }
+
+        // Boutons Next et Previous
+        nextBtn.addEventListener("click", () => {
+            current = (current + 1) % tracks.length;
+            playTrack(current);
+        });
+
+        prevBtn.addEventListener("click", () => {
+            current = (current - 1 + tracks.length) % tracks.length;
+            playTrack(current);
+        });
+    </script>
+</body>
+</html>

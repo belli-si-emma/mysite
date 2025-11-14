@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Belli-Si-Emma</title>
+    <link rel="stylesheet" type="text/css" href="../css/style1.css"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        /* Bouton musique */
+        #musicButton {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: rgba(0,0,0,0.6);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 50%;
+            font-size: 1.2rem;
+        }
+
+        #musicButton:hover {
+            background-color: rgba(0,0,0,0.9);
+        }
+
+        /* Contact form styling (simple) */
+        #contact-form {
+            max-width: 600px;
+            margin: 20px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        #contact-form input, #contact-form textarea {
+            padding: 10px;
+            font-size: 1rem;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        #contact-form button {
+            padding: 10px;
+            font-size: 1rem;
+            cursor: pointer;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        #contact-form button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Musique automatique -->
+    <audio id="maMusique" src="../audio/maChanson.mp3" autoplay loop></audio>
+    <button id="musicButton" onclick="toggleMusic()">🔊</button>
+
+    <section id="wrap">
+        <header>
+            <h1>Contactez Belli-Si-Emma</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><button class="bouton"><a href="../index.html">Accueil</a></button></li>
+                <li class="deroule">
+                    <button class="bouton">Menu</button>
+                    <ul class="deroule-contenu">
+                        <li><a href="Introduction.html">Introduction</a></li>
+                        <li><a href="Albums.html">Albums</a></li>
+                        <li><a href="Prochainement.html">Prochainement</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <main>
+            <h2>Formulaire de contact</h2>
+            <p>Envoyez-moi un message pour toute question ou collaboration :</p>
+
+            <form id="contact-form" action="mailto:manue-90@hotmail.com" method="post" enctype="text/plain">
+                <input type="text" name="nom" placeholder="Votre nom" required>
+                <input type="email" name="email" placeholder="Votre email" required>
+                <input type="text" name="sujet" placeholder="Sujet" required>
+                <textarea name="message" placeholder="Votre message" rows="6" required></textarea>
+                <button type="submit">Envoyer</button>
+            </form>
+        </main>
+
+        <section id="social-media">
+            <h3>Suivez-moi sur les réseaux sociaux</h3>
+            <ul class="social-list">
+                <li><a href="https://www.tiktok.com/@bellisiemma" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+                <li><a href="https://www.iheart.com/artist/belli-si-emma-46533606/" target="_blank" rel="noopener noreferrer">iHeartRadio</a></li>
+                <li><a href="https://www.amazon.com/music/player/artists/B0F76MRVBF/belli-si-emma" target="_blank" rel="noopener noreferrer">Amazon Music</a></li>
+                <li><a href="https://www.boomplay.com/artists/111418426" target="_blank" rel="noopener noreferrer">Boomplay</a></li>
+                <li><a href="https://www.youtube.com/@Belli-Si-Emma" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://open.spotify.com/intl-fr/artist/1CN7XcaMcGs7IUkHrOBacC?si=YnxrQcAVTpCavARgxWy48w" target="_blank" rel="noopener noreferrer">Spotify</a></li>
+            </ul>
+        </section>
+
+        <footer>
+            <nav>
+                <ul>
+                    <li><a href="plan.html">Plan du site</a></li>
+                    <li><a href="mailto:manue-90@hotmail.com">Courriel webmestre</a></li>
+                </ul>
+            </nav>
+        </footer>
+    </section>
+
+    <script>
+        // Musique Play/Pause
+        const audio = document.getElementById('maMusique');
+        function toggleMusic() {
+            if(audio.paused) {
+                audio.play();
+            } else {
+                audio.pause();
+            }
+        }
+    </script>
+</body>
+</html>

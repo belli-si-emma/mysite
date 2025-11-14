@@ -1,0 +1,302 @@
+﻿/* =============================== */
+/* Fichier CSS : style1.css (Cosmos) */
+/* =============================== */
+
+/* ------------------------------- */
+/* Gestion des viewport */
+@media (min-width: 1200px) {
+    body { padding-left: 50px; padding-right: 50px; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+    body { padding-left: 30px; padding-right: 30px; }
+}
+@media (max-width: 767px) {
+    body { padding-left: 20px; padding-right: 20px; }
+}
+@media (max-width: 480px) {
+    body { padding-left: 5px; padding-right: 5px; }
+}
+
+/* ------------------------------- */
+/* Police personnalisée */
+@font-face {
+    font-family: fontnoel;
+    src: url("../police/PWHappyChristmas.ttf");
+}
+
+/* ------------------------------- */
+/* Style global */
+body {
+    background:
+        linear-gradient(
+            rgba(5, 5, 30, 0.8),
+            rgba(30, 0, 50, 0.7),
+            rgba(0, 0, 0, 0.9)
+        ),
+        url('../image/plan.jpg') repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #e0e8ff;
+    font-weight: bold;
+    -webkit-text-stroke: 1px rgba(0,0,0,0.5);
+    text-stroke: 1px rgba(0,0,0,0.5);
+    text-shadow: 0 0 6px rgba(200,200,255,0.6);
+    cursor: url('../image/chicken.cur'), auto;
+}
+
+#wrap {
+    width: 960px;
+    margin: auto;
+    background: rgba(10, 10, 25, 0.6); /* semi-transparent */
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(100, 0, 150, 0.6);
+    padding: 20px;
+}
+
+/* ------------------------------- */
+/* En-tête */
+header h1 {
+    color: #fff;
+    font-family: fontnoel, "Comic Sans MS", Tahoma, Verdana;
+    font-size: 4em;
+    margin: 0;
+    font-weight: bold;
+    text-shadow: 0 0 15px #9a4dff, 0 0 30px #0044ff;
+}
+
+/* ------------------------------- */
+/* Menu de navigation */
+nav {
+    background: linear-gradient(90deg, #0d001a, #000011, #0d001a);
+    padding: 10px;
+    border-bottom: 2px solid #6633cc;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #e0e8ff;
+    font-family: "Comic Sans MS", Tahoma, Verdana, Arial;
+    font-size: 1em;
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow: 0 0 6px #8a2be2;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background 0.4s ease, color 0.4s ease;
+    cursor: url('../image/chicken.cur'), pointer;
+}
+
+nav ul li a:hover {
+    background: rgba(150, 50, 200, 0.5);
+    color: #fff;
+}
+
+/* ------------------------------- */
+/* Boutons */
+.bouton {
+    background: transparent;
+    color: #e0e8ff;
+    padding: 14px 20px;
+    font-size: 1.2em;
+    border: 2px solid #6633cc;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: url('../image/chicken.cur'), pointer;
+}
+
+.bouton:hover {
+    background: linear-gradient(90deg, #6633cc, #000011);
+    color: #fff;
+    box-shadow: 0 0 12px #6633cc;
+}
+
+/* ------------------------------- */
+/* Menus déroulants */
+.deroule {
+    position: relative;
+    display: inline-block;
+}
+
+.deroule-contenu {
+    display: none;
+    position: absolute;
+    background: rgba(20, 20, 40, 0.95);
+    min-width: 180px;
+    box-shadow: 0 0 15px rgba(100, 0, 200, 0.7);
+    z-index: 1;
+    text-align: left;
+    padding-left: 10px;
+    border-radius: 6px;
+}
+
+.deroule-contenu a {
+    color: #e0e8ff;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    cursor: url('../image/chicken.cur'), pointer;
+}
+
+.deroule-contenu a:hover {
+    background: rgba(150, 50, 200, 0.5);
+}
+
+.deroule:hover .deroule-contenu {
+    display: block;
+}
+
+.deroule:hover .bouton {
+    background: linear-gradient(90deg, #6633cc, #000011);
+}
+
+/* ------------------------------- */
+/* Section centrale */
+main {
+    background: rgba(10, 10, 25, 0.6);
+    padding: 20px 5%;
+    border-radius: 12px;
+    color: #e0e8ff;
+    font-weight: bold;
+    box-shadow: 0 0 20px rgba(50, 0, 100, 0.7);
+}
+
+main h2 {
+    color: #fff;
+    font-family: "Century Gothic", Tahoma, Verdana, Arial;
+    font-size: 2em;
+    margin: 0;
+    padding: 1% 0;
+    text-shadow: 0 0 10px #8a2be2;
+}
+
+main h3 {
+    color: #cfcfff;
+    font-family: "Century Gothic", Tahoma, Verdana, Arial;
+    font-size: 1.3em;
+    margin: 20px;
+    padding-top: 1%;
+    text-shadow: 0 0 6px #0044ff;
+}
+
+main p {
+    color: #e6e6ff;
+    font-family: Tahoma, Verdana, Helvetica, Arial;
+    font-size: 1em;
+    text-align: justify;
+    padding: 2% 0;
+}
+
+/* ------------------------------- */
+/* Colonnes */
+.deuxcol {
+    background: rgba(15, 15, 40, 0.7);
+    padding: 1% 0;
+    border-radius: 8px;
+}
+
+.demipage {
+    display: inline-block;
+    width: 48%;
+    vertical-align: middle;
+    margin: 0;
+    padding: 0;
+}
+
+.demipage img {
+    max-width: 90%;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(255,255,255,0.2);
+    display: block;
+    margin: 0 auto;
+}
+
+.legende {
+    color: #aaaaff;
+    font-family: "Book Antiqua", Tahoma, Verdana, Arial;
+    font-size: 0.7em;
+    font-style: italic;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* ------------------------------- */
+/* Réseaux sociaux */
+#social-media {
+    background: linear-gradient(90deg, #000011, #1a0033, #000011);
+    padding: 20px 0;
+    margin-top: 30px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    color: #e0e8ff;
+    font-weight: bold;
+    box-shadow: 0 0 20px rgba(100, 0, 200, 0.6);
+}
+
+#social-media h3 {
+    color: #fff;
+    font-family: "Century Gothic", Tahoma, Verdana, Arial;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px #9a4dff;
+}
+
+.social-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    display: inline-flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.social-list li a {
+    text-decoration: none;
+    color: #e0e8ff;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 8px 14px;
+    border: 2px solid #6633cc;
+    border-radius: 6px;
+    display: inline-block;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+    cursor: url('../image/chicken.cur'), pointer;
+}
+
+.social-list li a:hover,
+.social-list li a:focus {
+    background: #6633cc;
+    border-color: #fff;
+    color: #fff;
+    box-shadow: 0 0 12px #9a4dff;
+}
+
+/* ------------------------------- */
+/* Images globales */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
